@@ -1,0 +1,10 @@
+{
+  "BOT_NAME": "Bibosevich",
+  "MC_VER": "1.16.5",
+  "MC_SERVER": "play.KALTIME.su",
+  "MC_PORT": 25565,
+  "PROXY_HOST": "87.120.166.74",
+  "PROXY_PORT": 9000,
+  "PROXY_USER": "Globus",
+  "PROXY_PASS": "Proxy"
+}
